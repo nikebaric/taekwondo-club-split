@@ -11,6 +11,20 @@ export function proxy(request: NextRequest) {
     return NextResponse.next();
   }
 
+  if (pathname === "/hr" || pathname.startsWith("/hr/")) {
+    const url = request.nextUrl.clone();
+    url.pathname = pathname === "/hr" ? "/" : pathname.slice(3) || "/";
+    return NextResponse.redirect(url);
+  }
+
+  if (pathname === "/en/admin" || pathname.startsWith("/en/admin/")) {
+    const url = request.nextUrl.clone();
+    url.pathname = pathname.slice(3) || "/admin";
+    const response = NextResponse.rewrite(url);
+    response.headers.set("x-locale", "en");
+    return response;
+  }
+
   if (pathname.startsWith("/admin")) {
     const response = NextResponse.next();
     response.headers.set("x-locale", defaultLocale);
