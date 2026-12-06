@@ -4,7 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { GalleryAlbumStack } from "@/components/gallery-album-stack";
 import { galleryAlbumHeroGradientClass, galleryAlbumHeroStripClass } from "@/components/gallery-item";
-import { type GalleryAlbum, getAlbumCover, getGalleryAlbumBySlug } from "@/config/gallery";
+import { getAlbumCover, getGalleryAlbumBySlug } from "@/config/gallery";
 import { locales } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { galleryMediaLabel } from "@/i18n/gallery-media-label";

@@ -1,5 +1,5 @@
 /**
- * Root layout — fonts, global styles, dynamic `lang` from middleware.
+ * Root layout — fonts, global styles, dynamic `lang` from proxy.
  */
 import type { Metadata } from "next";
 import { DM_Sans, Bebas_Neue } from "next/font/google";
