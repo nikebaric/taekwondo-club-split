@@ -24,7 +24,11 @@ export default async function AdminNovaNovostPage() {
       <div className="mt-10">
         <AdminNewsForm
           initialPublishedAtIso={new Date().toISOString()}
-          a={a}
+          a={{
+            newsForm: a.newsForm,
+            galleryFields: (({ coverOption: _c, ...rest }) => rest)(a.galleryFields),
+            saveFailed: a.saveFailed, networkErrorRetry: a.networkErrorRetry, saving: a.saving, saveChanges: a.saveChanges, deleteFailed: a.deleteFailed, networkError: a.networkError, back: a.back,
+          }}
           listPath={lp("/admin/objava")}
           newsPath={lp("/portal-novosti")}
         />

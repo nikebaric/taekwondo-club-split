@@ -17,7 +17,7 @@
 // Unlike an enum, this generates zero runtime code.
 export type AchievementMedal = "gold" | "silver" | "bronze";
 
-export type AchievementAgeGroup = "seniori" | "juniori" | "kadeti";
+export type AchievementAgeGroup = "seniori" | "juniori" | "kadeti" | "mladi-kadeti";
 
 export type AchievementDiscipline = "forme" | "borbe";
 

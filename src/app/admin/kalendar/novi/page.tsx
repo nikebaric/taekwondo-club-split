@@ -23,7 +23,7 @@ export default async function AdminKalendarNoviPage() {
         {a.calendar.newEvent}
       </h1>
       <div className="mt-10">
-        <AdminCalendarEventForm mode="create" a={a} listPath={lp("/admin/kalendar")} />
+        <AdminCalendarEventForm mode="create" a={{ calendarForm: a.calendarForm, saveFailed: a.saveFailed, networkError: a.networkError, saving: a.saving, saveChanges: a.saveChanges }} listPath={lp("/admin/kalendar")} />
       </div>
       <div className="mt-12 text-center text-sm text-[var(--muted)]">
         <AdminBackNav label={a.back} />

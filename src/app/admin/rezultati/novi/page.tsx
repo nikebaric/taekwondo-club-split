@@ -23,7 +23,12 @@ export default async function AdminRezultatiNoviPage() {
         {a.results.newResult}
       </h1>
       <div className="mt-10">
-        <AdminAchievementForm mode="create" a={a} rt={t.resultsTable} listPath={lp("/admin/rezultati")} />
+        <AdminAchievementForm
+            mode="create"
+            a={{ achievementForm: a.achievementForm, saveFailed: a.saveFailed, networkError: a.networkError, saving: a.saving, saveChanges: a.saveChanges }}
+            rt={t.resultsTable}
+            listPath={lp("/admin/rezultati")}
+          />
       </div>
       <div className="mt-12 text-center text-sm text-[var(--muted)]">
         <AdminBackNav label={a.back} />

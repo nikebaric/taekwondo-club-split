@@ -116,6 +116,7 @@ function disciplineBadgeClass(d: AchievementDiscipline): string {
 function ageGroupLabel(ag: AchievementAgeGroup, rt: Dictionary["resultsTable"]): string {
   if (ag === "seniori") return rt.seniors;
   if (ag === "juniori") return rt.juniors;
+  if (ag === "mladi-kadeti") return rt.mladiKadeti;
   return rt.cadets;
 }
 
@@ -316,6 +317,7 @@ export function AchievementsTable({ rows, locale }: { rows: ClubAchievement[]; l
                   ["seniori", rt.seniors],
                   ["juniori", rt.juniors],
                   ["kadeti", rt.cadets],
+                  ["mladi-kadeti", rt.mladiKadeti],
                 ] as const
               ).map(([key, label]) => (
                 <button

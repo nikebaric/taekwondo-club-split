@@ -12,9 +12,18 @@ type ModeProps =
   | { mode: "create" }
   | { mode: "edit"; initial: ClubCalendarEvent };
 
+/** Only the plain-string slices the form actually uses — no functions. */
+type AProps = {
+  calendarForm: AdminPanel["calendarForm"];
+  saveFailed: string;
+  networkError: string;
+  saving: string;
+  saveChanges: string;
+};
+
 type Props = ModeProps & {
   listPath: string;
-  a: AdminPanel;
+  a: AProps;
 };
 
 export function AdminCalendarEventForm(props: Props) {

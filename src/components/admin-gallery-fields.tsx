@@ -7,7 +7,7 @@ export type AdminGalleryFieldsProps = {
   mode: "create" | "edit";
   existingImageSrcs?: string[];
   initialCoverSrc?: string | null;
-  labels: AdminPanel["galleryFields"];
+  labels: Omit<AdminPanel["galleryFields"], "coverOption">;
 };
 
 export function AdminGalleryFields({
@@ -80,7 +80,7 @@ export function AdminGalleryFields({
           >
             {Array.from({ length: effectiveCount }, (_, i) => (
               <option key={i} value={i}>
-                {g.coverOption(i + 1)}
+                {`Image ${i + 1}`}
                 {mode === "edit" && uploadCount === 0 && existingImageSrcs[i]
                   ? ` — …/${existingImageSrcs[i].split("/").pop()}`
                   : ""}

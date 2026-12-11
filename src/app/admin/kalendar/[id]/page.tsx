@@ -32,7 +32,7 @@ export default async function AdminKalendarEditPage({ params }: Props) {
         {a.calendar.editEvent}
       </h1>
       <div className="mt-10">
-        <AdminCalendarEventForm mode="edit" initial={ev} a={a} listPath={lp("/admin/kalendar")} />
+        <AdminCalendarEventForm mode="edit" initial={ev} a={{ calendarForm: a.calendarForm, saveFailed: a.saveFailed, networkError: a.networkError, saving: a.saving, saveChanges: a.saveChanges }} listPath={lp("/admin/kalendar")} />
       </div>
       <div className="mt-12 text-center text-sm text-[var(--muted)]">
         <AdminBackNav label={a.back} />

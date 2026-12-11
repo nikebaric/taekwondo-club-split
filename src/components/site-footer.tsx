@@ -55,7 +55,14 @@ export function SiteFooter({ locale }: Props) {
             <div>{t.site.address.venueName}</div>
             <div>{site.address.street}</div>
             <div>
-              {site.city}, {t.site.address.region}, {t.site.address.country} {site.address.postalCode}
+              {site.address.postalCode} {site.city}
+            </div>
+          </address>
+          <address className="mt-4 space-y-1 text-sm not-italic leading-relaxed text-slate-600">
+            <div>{t.schedule.gripe.venueName}</div>
+            <div>{site.gripe.street}</div>
+            <div>
+              {site.gripe.postalCode} {site.city}
             </div>
           </address>
         </div>

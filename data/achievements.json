@@ -1,31 +1,74 @@
 [
   {
-    "id": "ac000001-0000-4000-8000-000000000001",
+    "id": "11b5346a-1386-4a8d-ada2-eb186a8d4e44",
+    "medal": "bronze",
+    "discipline": "forme",
+    "name": "Sara Centner",
+    "competition": "PRVENSTVO HRVATSKE 2026 Zaprešić",
+    "date": "2026-03-21",
+    "ageGroup": "mladi-kadeti"
+  },
+  {
+    "id": "0c1741c4-b142-4cfa-a917-c9004f0d0ef9",
+    "medal": "bronze",
+    "discipline": "forme",
+    "name": "Mislav Strinić",
+    "competition": "PRVENSTVO HRVATSKE 2026 Zaprešić",
+    "date": "2026-03-21",
+    "ageGroup": "seniori"
+  },
+  {
+    "id": "1df60ece-07b7-4710-8517-d947ae000917",
+    "medal": "bronze",
+    "discipline": "forme",
+    "name": "Matej Mioč",
+    "competition": "PRVENSTVO HRVATSKE 2026 Zaprešić",
+    "date": "2026-03-21",
+    "ageGroup": "seniori"
+  },
+  {
+    "id": "2764748b-cabe-4bb5-bbbb-89a9a69c2be8",
     "medal": "gold",
     "discipline": "forme",
-    "name": "— unesite ime natjecatelja —",
-    "competition": "Državno / regionalno prvenstvo (ITF)",
-    "date": "2024-09-14",
-    "ageGroup": "kadeti",
-    "kategorija": "do 45 kg",
-    "pojas": "zuti"
+    "name": "Matej Mioč",
+    "competition": "STUDENTSKO PRVENSTVO HRVATSKE 2026.",
+    "date": "2026-04-26",
+    "ageGroup": "seniori"
   },
   {
-    "id": "ac000001-0000-4000-8000-000000000002",
-    "medal": "silver",
-    "discipline": "borbe",
-    "name": "— unesite ime natjecatelja —",
-    "competition": "Open natjecanje",
-    "date": "2024-03-22",
-    "ageGroup": "juniori"
-  },
-  {
-    "id": "ac000001-0000-4000-8000-000000000003",
+    "id": "e0d4a9ec-2f3b-4b8f-8617-9001df726bb1",
     "medal": "bronze",
     "discipline": "borbe",
-    "name": "— unesite ime natjecatelja —",
-    "competition": "Memorijal / klupsko natjecanje",
-    "date": "2023-11-05",
+    "name": "Matej Mioč",
+    "competition": "STUDENTSKO PRVENSTVO HRVATSKE 2026.",
+    "date": "2026-04-26",
+    "ageGroup": "seniori"
+  },
+  {
+    "id": "45f65b36-e99a-4276-8cb6-760ecd7b9103",
+    "medal": "gold",
+    "discipline": "forme",
+    "name": "Matej Mioč",
+    "competition": "MEĐUNARODNI DALMACIJA KUP 2026",
+    "date": "2026-05-09",
+    "ageGroup": "seniori"
+  },
+  {
+    "id": "43db50a9-8359-41b3-8bf4-7bb29e2dcde5",
+    "medal": "gold",
+    "discipline": "forme",
+    "name": "Matej Mioč",
+    "competition": "MEĐUNARODNO PRVENSTVO DUBROVNIKA 2026",
+    "date": "2026-10-24",
+    "ageGroup": "seniori"
+  },
+  {
+    "id": "af9f71a9-5776-455c-9b42-17d0c74f8161",
+    "medal": "gold",
+    "discipline": "forme",
+    "name": "Matej Mioč",
+    "competition": "KUP MARJANA VUKOVARU S LJUBAVLJU 2026",
+    "date": "2026-11-22",
     "ageGroup": "seniori"
   }
 ]

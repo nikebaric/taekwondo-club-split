@@ -18,7 +18,17 @@ export type AdminNewsFormProps = {
   existingImageSrcs?: string[];
   initialCoverSrc?: string | null;
   initialPublishedAtIso: string;
-  a: AdminPanel;
+  a: {
+    newsForm: AdminPanel["newsForm"];
+    galleryFields: Omit<AdminPanel["galleryFields"], "coverOption">;
+    saveFailed: string;
+    networkErrorRetry: string;
+    saving: string;
+    saveChanges: string;
+    deleteFailed: string;
+    networkError: string;
+    back: string;
+  };
   listPath: string;
   newsPath: string;
 };

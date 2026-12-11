@@ -63,7 +63,11 @@ export default async function AdminEditNewsPage({ params }: Props) {
           existingImageSrcs={gallery.images}
           initialCoverSrc={initialCoverSrc}
           initialPublishedAtIso={post.date}
-          a={a}
+          a={{
+            newsForm: a.newsForm,
+            galleryFields: (({ coverOption: _c, ...rest }) => rest)(a.galleryFields),
+            saveFailed: a.saveFailed, networkErrorRetry: a.networkErrorRetry, saving: a.saving, saveChanges: a.saveChanges, deleteFailed: a.deleteFailed, networkError: a.networkError, back: a.back,
+          }}
           listPath={lp("/admin/objava")}
           newsPath={lp("/portal-novosti")}
         />

@@ -32,7 +32,13 @@ export default async function AdminRezultatiEditPage({ params }: Props) {
         {a.results.editTitle}
       </h1>
       <div className="mt-10">
-        <AdminAchievementForm mode="edit" initial={row} a={a} rt={t.resultsTable} listPath={lp("/admin/rezultati")} />
+        <AdminAchievementForm
+            mode="edit"
+            initial={row}
+            a={{ achievementForm: a.achievementForm, saveFailed: a.saveFailed, networkError: a.networkError, saving: a.saving, saveChanges: a.saveChanges }}
+            rt={t.resultsTable}
+            listPath={lp("/admin/rezultati")}
+          />
       </div>
       <div className="mt-12 text-center text-sm text-[var(--muted)]">
         <AdminBackNav label={a.back} />

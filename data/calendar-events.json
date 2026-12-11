@@ -1,15 +1,9 @@
 [
   {
-    "id": "ce000001-0000-4000-8000-000000000001",
-    "title": "— unesite naziv događaja —",
-    "date": "2026-09-20",
-    "place": "Zagreb",
-    "organizator": "Hrvatski ITF savez"
-  },
-  {
-    "id": "ce000001-0000-4000-8000-000000000002",
-    "title": "— unesite naziv događaja —",
-    "date": "2026-05-10",
-    "place": "Split"
+    "id": "a747fa1a-9137-40bb-974b-f6bc7af1b562",
+    "title": "AETF European Taekwon-Do Championships 2027",
+    "date": "2027-04-12",
+    "place": "Riccione, Italy",
+    "organizator": "FITAE-ITF"
   }
 ]

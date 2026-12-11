@@ -39,7 +39,7 @@ function slotToToken(s: LayoutSlot): string {
   return `y${s.ytIndex}`;
 }
 
-function itemKindLabel(item: GalleryItem, gf: AdminPanel["galleryForm"]): string {
+function itemKindLabel(item: GalleryItem, gf: Pick<AdminPanel["galleryForm"], "kindImage" | "kindYoutube" | "kindVideo">): string {
   if (item.kind === "image") return gf.kindImage;
   if (item.kind === "youtube") return gf.kindYoutube;
   return gf.kindVideo;
@@ -55,7 +55,17 @@ export type AdminGalleryAlbumFormProps = {
   mode: "create" | "edit";
   editSlug?: string;
   initialAlbum?: GalleryAlbum;
-  a: AdminPanel;
+  a: {
+    galleryForm: Omit<AdminPanel["galleryForm"], "fileFallback" | "youtubeFallback" | "filesSelected">;
+    saveFailed: string;
+    networkErrorRetry: string;
+    deleteFailed: string;
+    networkError: string;
+    saving: string;
+    moveUp: string;
+    moveDown: string;
+    back: string;
+  };
   listPath: string;
   publicGalleryPath: string;
 };
@@ -170,11 +180,11 @@ export function AdminGalleryAlbumForm({
     }
     if (slot.kind === "newFile") {
       const f = mediaQueue[slot.fileIndex];
-      return f ? f.name : gf.fileFallback(slot.fileIndex + 1);
+      return f ? f.name : `File ${slot.fileIndex + 1}`;
     }
     if (slot.kind === "newYoutube") {
       const y = ytParsed.items[slot.ytIndex];
-      return y ? y.title : gf.youtubeFallback(slot.ytIndex + 1);
+      return y ? y.title : `YouTube ${slot.ytIndex + 1}`;
     }
     return "";
   }
@@ -369,7 +379,7 @@ export function AdminGalleryAlbumForm({
         />
         {mediaQueue.length > 0 ? (
           <p className="mt-2 text-xs text-slate-600">
-            {gf.filesSelected(mediaQueue.length)}
+            {`Files selected: ${mediaQueue.length}. Selecting again replaces the whole set.`}
           </p>
         ) : null}
       </div>

@@ -26,7 +26,10 @@ export default async function AdminNoviAlbumPage() {
       <div className="mt-10">
         <AdminGalleryAlbumForm
           mode="create"
-          a={a}
+          a={{
+            galleryForm: (({ fileFallback: _f, youtubeFallback: _y, filesSelected: _s, ...rest }) => rest)(a.galleryForm),
+            saveFailed: a.saveFailed, networkErrorRetry: a.networkErrorRetry, deleteFailed: a.deleteFailed, networkError: a.networkError, saving: a.saving, moveUp: a.moveUp, moveDown: a.moveDown, back: a.back,
+          }}
           listPath={lp("/admin/galerija")}
           publicGalleryPath={lp("/galerija")}
         />

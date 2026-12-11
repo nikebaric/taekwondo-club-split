@@ -290,6 +290,7 @@ export const en: Dictionary = {
     seniors: "Seniors",
     juniors: "Juniors",
     cadets: "Cadets",
+    mladiKadeti: "Mlađi kadeti",
     belts: {
       bijeli: "White",
       zuti: "Yellow",

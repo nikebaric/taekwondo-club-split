@@ -14,9 +14,18 @@ type ModeProps =
   | { mode: "create" }
   | { mode: "edit"; initial: ClubAchievement };
 
+/** Only the plain-string slices the form actually uses — no functions. */
+type AProps = {
+  achievementForm: AdminPanel["achievementForm"];
+  saveFailed: string;
+  networkError: string;
+  saving: string;
+  saveChanges: string;
+};
+
 type Props = ModeProps & {
   listPath: string;
-  a: AdminPanel;
+  a: AProps;
   rt: Dictionary["resultsTable"];
 };
 
@@ -128,6 +137,7 @@ export function AdminAchievementForm(props: Props) {
             <option value="seniori">{rt.seniors}</option>
             <option value="juniori">{rt.juniors}</option>
             <option value="kadeti">{rt.cadets}</option>
+            <option value="mladi-kadeti">{rt.mladiKadeti}</option>
           </select>
         </label>
       </div>

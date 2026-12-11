@@ -289,6 +289,7 @@ export const hr = {
     seniors: "Seniori",
     juniors: "Juniori",
     cadets: "Kadeti",
+    mladiKadeti: "Mlađi kadeti",
     belts: {
       bijeli: "Bijeli",
       zuti: "Žuti",

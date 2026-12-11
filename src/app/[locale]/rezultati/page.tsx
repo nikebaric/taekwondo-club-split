@@ -3,7 +3,6 @@ import { AchievementsTable } from "@/components/achievements-table";
 import { SectionHeading } from "@/components/section-heading";
 import { localizeAchievement } from "@/lib/localize-club-data";
 import { readAchievements } from "@/lib/achievements-store";
-import { site } from "@/config/site";
 import { getPageLocale } from "@/i18n/locale";
 
 type Props = { params: Promise<{ locale: string }> };
@@ -18,14 +17,19 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function ResultsPage({ params }: Props) {
   const { locale, t } = await getPageLocale(params);
-  const { gold, silver, bronze } = site.medalStats;
-  const achievements = (await readAchievements()).map((a) => localizeAchievement(a, locale));
+  const currentYear = new Date().getFullYear();
+  const allAchievements = await readAchievements();
+  const yearAchievements = allAchievements.filter((a) => a.date.startsWith(`${currentYear}-`));
+  const gold = yearAchievements.filter((a) => a.medal === "gold").length;
+  const silver = yearAchievements.filter((a) => a.medal === "silver").length;
+  const bronze = yearAchievements.filter((a) => a.medal === "bronze").length;
+  const achievements = allAchievements.map((a) => localizeAchievement(a, locale));
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-24">
       <SectionHeading
         eyebrow={t.results.eyebrow}
-        title={t.results.title}
+        title={`${t.results.title} ${currentYear}`}
         subtitle={`${t.results.subtitle} ${t.meta.siteName}.`}
       />
       <div className="mt-14 grid gap-6 sm:grid-cols-3">

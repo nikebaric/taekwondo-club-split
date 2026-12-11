@@ -8,7 +8,7 @@ import {
 
 const MEDALS = new Set<AchievementMedal>(["gold", "silver", "bronze"]);
 const DISC = new Set<AchievementDiscipline>(["forme", "borbe"]);
-const AGE = new Set<AchievementAgeGroup>(["seniori", "juniori", "kadeti"]);
+const AGE = new Set<AchievementAgeGroup>(["seniori", "juniori", "kadeti", "mladi-kadeti"]);
 const BELTS = new Set<AchievementBelt>(ACHIEVEMENT_BELTS);
 
 function isIsoDate(s: string): boolean {
