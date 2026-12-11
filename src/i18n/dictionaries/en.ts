@@ -1,4 +1,4 @@
-import { PORTAL_BRAND_NAME } from "@/config/news-portal";
+﻿import { PORTAL_BRAND_NAME } from "@/config/news-portal";
 import { adminPanelEn } from "@/i18n/dictionaries/admin-panel";
 import type { Dictionary } from "@/i18n/dictionaries/hr";
 
@@ -68,7 +68,7 @@ export const en: Dictionary = {
     taekwondoMeaningShort:
       "The name combines tae (foot), kwon (fist), and do (way or path) — the art of striking with hands and feet.",
     hours:
-      "Training: Monday 19:30–20:30 and Saturday 17:00–18:00 (OS “BRDA” school hall). Check Facebook for schedule changes.",
+      "Training: Monday 19:30–20:30 and Saturday 17:00–18:00 (OS “BRDA” school hall).",
     medalFootnote: "Gold, silver, and bronze medals at competitions",
     address: {
       venueName: 'Elementary School “BRDA”',
@@ -113,7 +113,7 @@ export const en: Dictionary = {
     headCoach: {
       role: "Head coach",
       bio: [
-        "Dr. sc. Nenad Bulović is head coach of Taekwondo Club Split and holds VI DAN within the International Taekwon-Do Federation (ITF). He leads children and adult groups at Elementary School “BRDA”, with a focus on safe progress and club values.",
+        "Dr. sc. Nenad Bulović is head coach of Taekwondo Club Split and holds VI DAN within the International Taekwon-Do Federation (ITF). He leads children and adult groups at Elementary School “BRDA” and Sportski centar Gripe, with a focus on safe progress and club values.",
         `He publishes club news on ${PORTAL_BRAND_NAME}. For enrollment and schedule questions, call the club number on the Contact page.`,
       ],
     },
@@ -121,7 +121,7 @@ export const en: Dictionary = {
       heroEyebrow: "Head coach",
       eyebrow: "Coaching staff",
       title: "Club leadership",
-      subtitle: `The head coach runs sessions at OS “BRDA” and club posts on ${PORTAL_BRAND_NAME}.`,
+      subtitle: `The head coach runs sessions at OS “BRDA” and SC Gripe and club posts on ${PORTAL_BRAND_NAME}.`,
       collaborators: "Assistant coaches",
       otherCoaches: "Other coaches",
       collaboratorsNote:
@@ -162,7 +162,7 @@ export const en: Dictionary = {
       eyebrow: "Enrollment",
       title: "New members — children & adults",
       bodyBeforeContact:
-        "We welcome new children and adults year-round. Sessions are held at Elementary School “BRDA”. For more information see",
+        "We welcome new children and adults year-round. Sessions are held at Elementary School “BRDA” and Sportski centar Gripe. For more information see",
       bodyBetween: ", and for the hall address and schedule see",
       bodyAfter: ".",
       callLabel: "Call to enroll",
@@ -177,7 +177,7 @@ export const en: Dictionary = {
     },
   },
   about: {
-    metaDescription: "ITF Taekwon-Do training in Split (OS “BRDA”).",
+    metaDescription: "ITF Taekwon-Do training in Split (OS “BRDA” and SC Gripe).",
     eyebrow: "Our club",
     title: "Taekwon-Do in Split",
     subtitlePrefix: "is a non-profit sports club.",
@@ -197,7 +197,7 @@ export const en: Dictionary = {
     heroAlt: "Taekwondo Club Split — training",
     eyebrow: "Training",
     title: "Children & adults",
-    subtitleSuffix: "Sessions follow the weekly schedule at",
+    subtitleSuffix: "Sessions follow the weekly schedule at Elementary School “BRDA” and Sportski centar Gripe.",
     curriculumTitle: "What training includes",
     curriculumIntro: "Summary from the club program — order and emphasis are adapted by the coach per group.",
     curriculumOutro:
@@ -209,7 +209,7 @@ export const en: Dictionary = {
       {
         name: "Children & juniors",
         detail:
-          "Pace and content match age — coordination, discipline, and belt progression. At OS “BRDA” we welcome the youngest members with a safe approach.",
+          "Pace and content match age — coordination, discipline, and belt progression. At OS “BRDA” and SC Gripe we welcome the youngest members with a safe approach.",
         imageAlt: "Children training at Elementary School BRDA",
       },
       {
@@ -225,16 +225,9 @@ export const en: Dictionary = {
     eyebrow: "Club",
     title: "Training",
     subtitlePrefix: "Sessions are held at Elementary School “BRDA” and Sportski centar Gripe.",
-    subtitleSuffix: "For last-minute changes, check",
-    subtitleSuffixEnd: "on Facebook first.",
     hall: "Training hall",
     whereWeTrain: "Where we train",
-    hoursSummary: "Schedule summary:",
     mapIntro: "The training hall is at",
-    mapIntroEnd:
-      "Use the embedded map to zoom; for navigation or a larger view open the location in",
-    googleMaps: "Google Maps",
-    mapIntroEnd2: "using the link below.",
     weeklySchedule: "Weekly schedule",
     trainingTimes: "Session times",
     tableDay: "Day",

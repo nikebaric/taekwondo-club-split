@@ -24,7 +24,6 @@ export default async function SchedulePage({ params }: Props) {
       hallLine: null as string | null,
       street: site.address.street,
       postalCode: site.address.postalCode,
-      hours: t.site.hours,
       embedUrl: site.mapsEmbedUrl,
       placeUrl: site.mapsPlaceUrl,
     },
@@ -34,7 +33,6 @@ export default async function SchedulePage({ params }: Props) {
       hallLine: s.gripe.hallName,
       street: site.gripe.street,
       postalCode: site.gripe.postalCode,
-      hours: s.gripe.hours,
       embedUrl: site.gripe.mapsEmbedUrl,
       placeUrl: site.gripe.mapsPlaceUrl,
     },
@@ -45,7 +43,7 @@ export default async function SchedulePage({ params }: Props) {
       <SectionHeading
         eyebrow={s.eyebrow}
         title={s.title}
-        subtitle={`${s.subtitlePrefix} ${s.subtitleSuffix} ${t.meta.siteName} ${s.subtitleSuffixEnd}`}
+        subtitle={s.subtitlePrefix}
       />
       <div className="mt-14 grid gap-8 lg:grid-cols-2">
         {venues.map((venue) => (
@@ -67,15 +65,6 @@ export default async function SchedulePage({ params }: Props) {
                 {t.site.address.region}, {t.site.address.country}
               </div>
             </address>
-            {venue.hours ? (
-              <p className="mt-5 text-sm leading-relaxed text-slate-600">
-                <span className="font-medium text-slate-800">{s.hoursSummary}</span> {venue.hours}
-              </p>
-            ) : null}
-            <p className="mt-6 text-sm leading-relaxed text-[var(--muted)]">
-              {s.mapIntro} {venue.venueName}, {venue.street}, {site.city}. {s.mapIntroEnd}{" "}
-              <span className="font-medium text-slate-700">{s.googleMaps}</span> {s.mapIntroEnd2}
-            </p>
             <div className="mt-6">
               <LocationMap
                 embedUrl={venue.embedUrl}

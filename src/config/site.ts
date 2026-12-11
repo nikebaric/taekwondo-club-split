@@ -1,4 +1,4 @@
-/**
+﻿/**
  * CONCEPT: Centralized Configuration Pattern
  *
  * This file demonstrates the "single source of truth" pattern — all site-wide
@@ -51,7 +51,7 @@ export const site = {
   },
   /** Schedule summary for footer and contact page (per leaflet; check Facebook for changes). */
   hours:
-    "Treningi: ponedjeljak 19:30–20:30 i subota 17:00–18:00 (dvorana OS „BRDA“). Za izvanredne izmjene pratite Facebook.",
+    "Treninzi: ponedjeljak 19:30–20:30 i subota 17:00–18:00 (dvorana OS „BRDA“). Za izvanredne izmjene pratite Facebook.",
   /** Embedded Google map — pin at the training venue address */
   mapsEmbedUrl:
     "https://maps.google.com/maps?q=Put+Brda+2,+21000+Split,+Hrvatska&hl=hr&z=17&output=embed",
@@ -125,7 +125,7 @@ export const site = {
     photo: "/images/nenad-bulovic-vi-dan.png",
     /** Short paragraphs for display on the page (edit as desired). */
     bio: [
-      "Dr. sc. Nenad Bulović glavni je trener Taekwondo kluba Split i nositelj majstorske razine VI. DAN unutar Međunarodne federacije taekwon-do (ITF). Na treningima u Osnovnoj školi „BRDA“ vodi skupine za djecu i odrasle, s naglaskom na siguran napredak i klupske vrijednosti.",
+      "Dr. sc. Nenad Bulović glavni je trener Taekwondo kluba Split i nositelj majstorske razine VI. DAN unutar Međunarodne federacije taekwon-do (ITF). Na treninzima u Osnovnoj školi „BRDA“ i Sportskom centru Gripe vodi skupine za djecu i odrasle, s naglaskom na siguran napredak i klupske vrijednosti.",
       "Na PORTAL BORBENI SPLIT objavljuje klupske obavijesti i sadržaj za članove; za upite o upisu i terminima dostupan je i na broju kluba navedenom na stranici Kontakt.",
     ],
   },

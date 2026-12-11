@@ -40,7 +40,7 @@ export default async function ProgramsPage({ params }: Props) {
         <SectionHeading
           eyebrow={p.eyebrow}
           title={p.title}
-          subtitle={`${t.site.styleLine} ${p.subtitleSuffix} ${t.site.address.venueName}.`}
+          subtitle={`${t.site.styleLine} ${p.subtitleSuffix}`}
         />
         <ul className="mx-auto mt-14 max-w-4xl space-y-6">
           {programs.map((prog) => (

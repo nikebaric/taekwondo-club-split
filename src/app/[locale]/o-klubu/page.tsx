@@ -29,7 +29,7 @@ export default async function AboutPage({ params }: Props) {
         <SectionHeading
           eyebrow={a.eyebrow}
           title={a.title}
-          subtitle={`${t.meta.siteName} ${a.subtitlePrefix} ${t.site.styleLine} ${locale === "en" ? "Sessions are held at" : "Treningi su u"} ${t.site.address.venueName}, ${site.address.street}.`}
+          subtitle={`${t.meta.siteName} ${a.subtitlePrefix} ${t.site.styleLine} ${locale === "en" ? "Sessions are held at" : "Treninzi su u"} ${t.site.address.venueName} ${locale === "en" ? "and" : "i"} ${t.schedule.gripe.venueName}.`}
         />
         <div className="mt-14 grid gap-12 lg:grid-cols-2 lg:items-start">
           <div className="relative aspect-[4/5] overflow-hidden rounded-2xl border border-slate-200 shadow-sm lg:aspect-[3/4]">

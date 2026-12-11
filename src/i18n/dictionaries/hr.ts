@@ -1,4 +1,4 @@
-import { PORTAL_BRAND_NAME } from "@/config/news-portal";
+﻿import { PORTAL_BRAND_NAME } from "@/config/news-portal";
 import { adminPanelHr } from "@/i18n/dictionaries/admin-panel";
 
 export const hr = {
@@ -67,7 +67,7 @@ export const hr = {
     taekwondoMeaningShort:
       "U nazivu: tae označava stopalo, kwon šaku, a do put ili način vježbanja — vještinu borbe nogama i rukama.",
     hours:
-      "Treningi: ponedjeljak 19:30–20:30 i subota 17:00–18:00 (dvorana OS „BRDA“). Za izvanredne izmjene pratite Facebook.",
+      "Treninzi: ponedjeljak 19:30–20:30 i subota 17:00–18:00 (dvorana OS „BRDA“).",
     medalFootnote: "Zlatne, srebrne i brončane — ukupno na natjecanjima",
     address: {
       venueName: 'Osnovna škola „BRDA"',
@@ -112,7 +112,7 @@ export const hr = {
     headCoach: {
       role: "Glavni trener",
       bio: [
-        "Dr. sc. Nenad Bulović glavni je trener Taekwondo kluba Split i nositelj majstorske razine VI. DAN unutar Međunarodne federacije taekwon-do (ITF). Na treningima u Osnovnoj školi „BRDA“ vodi skupine za djecu i odrasle, s naglaskom na siguran napredak i klupske vrijednosti.",
+        "Dr. sc. Nenad Bulović glavni je trener Taekwondo kluba Split i nositelj majstorske razine VI. DAN unutar Međunarodne federacije taekwon-do (ITF). Na treninzima u Osnovnoj školi „BRDA“ i Sportskom centru Gripe vodi skupine za djecu i odrasle, s naglaskom na siguran napredak i klupske vrijednosti.",
         `Na ${PORTAL_BRAND_NAME} objavljuje klupske obavijesti i sadržaj za članove; za upite o upisu i terminima dostupan je i na broju kluba navedenom na stranici Kontakt.`,
       ],
     },
@@ -120,7 +120,7 @@ export const hr = {
       heroEyebrow: "Glavni trener",
       eyebrow: "Stručni kadar",
       title: "Vodstvo kluba",
-      subtitle: `Glavni trener vodi treninge u dvorani OS „BRDA“ i klupske objave na ${PORTAL_BRAND_NAME}.`,
+      subtitle: `Glavni trener vodi treninge u dvorani OS „BRDA“ i SC Gripe i klupske objave na ${PORTAL_BRAND_NAME}.`,
       collaborators: "Suradnici",
       otherCoaches: "Ostali treneri",
       collaboratorsNote:
@@ -160,7 +160,7 @@ export const hr = {
     enroll: {
       eyebrow: "Upisi",
       title: "Novi članovi — djeca i odrasli",
-      bodyBeforeContact: "Svakodnevno vršimo upise djece i odraslih. Trening se odvija u dvorani u Osnovnoj školi „BRDA“. Za više informacija pogledajte",
+      bodyBeforeContact: "Svakodnevno vršimo upise djece i odraslih. Treninzi se odvijaju u Osnovnoj školi „BRDA“ i Sportskom centru Gripe. Za više informacija pogledajte",
       bodyBetween: ", a adresu dvorane i raspored na",
       bodyAfter: ".",
       callLabel: "Nazovite za upise",
@@ -175,7 +175,7 @@ export const hr = {
     },
   },
   about: {
-    metaDescription: 'ITF taekwon-do, trening u Splitu (OS „BRDA").',
+    metaDescription: 'ITF taekwon-do, trening u Splitu (OS „BRDA" i SC Gripe).',
     eyebrow: "Naš klub",
     title: "Taekwon-do u Splitu",
     subtitlePrefix: "neprofitni je sportski klub.",
@@ -195,7 +195,7 @@ export const hr = {
     heroAlt: "Taekwondo klub Split — trening",
     eyebrow: "Trening",
     title: "Djeca i odrasli",
-    subtitleSuffix: "Treningi prema rasporedu u dvorani",
+    subtitleSuffix: "Treninzi prema rasporedu u Osnovnoj školi „BRDA“ i Sportskom centru Gripe.",
     curriculumTitle: "Što sve uključuje trening",
     curriculumIntro: "Sažetak prema klupskom programu — redoslijed i naglasak prilagođava trener prema skupini.",
     curriculumOutro:
@@ -207,7 +207,7 @@ export const hr = {
       {
         name: "Djeca i juniori",
         detail:
-          "Tempo i sadržaj prilagođeni dobi — koordinacija, disciplina i napredovanje pojasevima. Na treningima u dvorani OS „BRDA“ klub okuplja i najmlađe polaznike uz siguran pristup.",
+          "Tempo i sadržaj prilagođeni dobi — koordinacija, disciplina i napredovanje pojasevima. Na treninzima u dvorani OS „BRDA“ i SC Gripe klub okuplja i najmlađe polaznike uz siguran pristup.",
         imageAlt: "Djeca na treningu u dvorani Osnovne škole BRDA",
       },
       {
@@ -222,18 +222,11 @@ export const hr = {
     metaDescription: "Gdje treniramo i termini",
     eyebrow: "Klub",
     title: "Treninzi",
-    subtitlePrefix: "Treningi su u Osnovnoj školi „BRDA“ i Sportskom centru Gripe.",
-    subtitleSuffix: "Za izvanredne izmjene termina prvo provjerite",
-    subtitleSuffixEnd: "na Facebooku.",
+    subtitlePrefix: "Treninzi su u Osnovnoj školi „BRDA“ i Sportskom centru Gripe.",
     hall: "Dvorana",
     whereWeTrain: "Gdje treniramo",
-    hoursSummary: "Sažetak termina:",
     mapIntro:
       "Dvorana za trening nalazi se u",
-    mapIntroEnd:
-      "Zoom na ugrađenoj karti podešava se na samoj karti; za navigaciju ili veći prikaz otvorite lokaciju u",
-    googleMaps: "Google Kartama",
-    mapIntroEnd2: "poveznicom ispod.",
     weeklySchedule: "Tjedni raspored",
     trainingTimes: "Termini treninga",
     tableDay: "Dan",
