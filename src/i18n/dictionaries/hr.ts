@@ -82,6 +82,18 @@ export const hr = {
         place: 'Dvorana · OS „BRDA"',
       },
       {
+        day: "Srijeda",
+        time: "17:00 – 18:15",
+        program: "Trening (djeca i odrasli)",
+        place: "SC Gripe · dvorana br. 3",
+      },
+      {
+        day: "Četvrtak",
+        time: "12:00 – 14:00",
+        program: "Trening (djeca i odrasli)",
+        place: "SC Gripe · dvorana br. 3",
+      },
+      {
         day: "Subota",
         time: "17:00 – 18:00",
         program: "Trening (djeca i odrasli)",
@@ -210,7 +222,7 @@ export const hr = {
     metaDescription: "Gdje treniramo i termini",
     eyebrow: "Klub",
     title: "Treninzi",
-    subtitlePrefix: "Treningi su u",
+    subtitlePrefix: "Treningi su u Osnovnoj školi „BRDA“ i Sportskom centru Gripe.",
     subtitleSuffix: "Za izvanredne izmjene termina prvo provjerite",
     subtitleSuffixEnd: "na Facebooku.",
     hall: "Dvorana",
@@ -228,6 +240,11 @@ export const hr = {
     tableTime: "Vrijeme",
     tableProgram: "Program",
     tablePlace: "Mjesto",
+    gripe: {
+      venueName: "Sportski centar Gripe",
+      hallName: "Dvorana za borilačke sportove br. 3",
+      hours: "Srijeda 17:00–18:15 i četvrtak 12:00–14:00.",
+    },
   },
   contact: {
     metaDescription: "telefon i obrazac za upit",

@@ -10,55 +10,88 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { t } = await getPageLocale(params);
   return {
     title: t.schedule.title,
-    description: `${t.schedule.metaDescription} — ${t.meta.siteName}, ${t.site.address.venueName}, ${t.meta.city}.`,
+    description: `${t.schedule.metaDescription} — ${t.meta.siteName}, ${t.site.address.venueName}, ${t.schedule.gripe.venueName}, ${t.meta.city}.`,
   };
 }
 
 export default async function SchedulePage({ params }: Props) {
   const { t } = await getPageLocale(params);
   const s = t.schedule;
+  const venues = [
+    {
+      key: "brda",
+      venueName: t.site.address.venueName,
+      hallLine: null as string | null,
+      street: site.address.street,
+      postalCode: site.address.postalCode,
+      hours: t.site.hours,
+      embedUrl: site.mapsEmbedUrl,
+      placeUrl: site.mapsPlaceUrl,
+    },
+    {
+      key: "gripe",
+      venueName: s.gripe.venueName,
+      hallLine: s.gripe.hallName,
+      street: site.gripe.street,
+      postalCode: site.gripe.postalCode,
+      hours: s.gripe.hours,
+      embedUrl: site.gripe.mapsEmbedUrl,
+      placeUrl: site.gripe.mapsPlaceUrl,
+    },
+  ];
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-24">
       <SectionHeading
         eyebrow={s.eyebrow}
         title={s.title}
-        subtitle={`${s.subtitlePrefix} ${t.site.address.venueName}. ${s.subtitleSuffix} ${t.meta.siteName} ${s.subtitleSuffixEnd}`}
+        subtitle={`${s.subtitlePrefix} ${s.subtitleSuffix} ${t.meta.siteName} ${s.subtitleSuffixEnd}`}
       />
-      <div className="mt-14 rounded-2xl border border-slate-200 bg-[var(--surface)] p-8 shadow-sm sm:p-10">
-        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-zinc-500">{s.hall}</p>
-        <h2 className="mt-2 font-[family-name:var(--font-display)] text-2xl tracking-[0.06em] text-slate-900">
-          {s.whereWeTrain}
-        </h2>
-        <address className="mt-4 text-sm not-italic leading-relaxed text-slate-700">
-          <div className="font-semibold text-slate-900">{t.site.address.venueName}</div>
-          <div>
-            {site.address.street}, {site.city} {site.address.postalCode}
+      <div className="mt-14 grid gap-8 lg:grid-cols-2">
+        {venues.map((venue) => (
+          <div
+            key={venue.key}
+            className="rounded-2xl border border-slate-200 bg-[var(--surface)] p-8 shadow-sm sm:p-10"
+          >
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-zinc-500">{s.hall}</p>
+            <h2 className="mt-2 font-[family-name:var(--font-display)] text-2xl tracking-[0.06em] text-slate-900">
+              {s.whereWeTrain}
+            </h2>
+            <address className="mt-4 text-sm not-italic leading-relaxed text-slate-700">
+              <div className="font-semibold text-slate-900">{venue.venueName}</div>
+              {venue.hallLine ? <div>{venue.hallLine}</div> : null}
+              <div>
+                {venue.street}, {site.city} {venue.postalCode}
+              </div>
+              <div>
+                {t.site.address.region}, {t.site.address.country}
+              </div>
+            </address>
+            {venue.hours ? (
+              <p className="mt-5 text-sm leading-relaxed text-slate-600">
+                <span className="font-medium text-slate-800">{s.hoursSummary}</span> {venue.hours}
+              </p>
+            ) : null}
+            <p className="mt-6 text-sm leading-relaxed text-[var(--muted)]">
+              {s.mapIntro} {venue.venueName}, {venue.street}, {site.city}. {s.mapIntroEnd}{" "}
+              <span className="font-medium text-slate-700">{s.googleMaps}</span> {s.mapIntroEnd2}
+            </p>
+            <div className="mt-6">
+              <LocationMap
+                embedUrl={venue.embedUrl}
+                title={`${s.hall} — ${venue.venueName}, ${venue.street}, ${site.city}`}
+              />
+            </div>
+            <a
+              href={venue.placeUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-5 inline-flex text-sm font-semibold text-[var(--accent)] underline-offset-2 hover:underline"
+            >
+              {t.common.openInMaps}
+            </a>
           </div>
-          <div>
-            {t.site.address.region}, {t.site.address.country}
-          </div>
-        </address>
-        {t.site.hours ? (
-          <p className="mt-5 max-w-2xl text-sm leading-relaxed text-slate-600">
-            <span className="font-medium text-slate-800">{s.hoursSummary}</span> {t.site.hours}
-          </p>
-        ) : null}
-        <p className="mt-6 max-w-2xl text-sm leading-relaxed text-[var(--muted)]">
-          {s.mapIntro} {t.site.address.venueName}, {site.address.street}, {site.city}. {s.mapIntroEnd}{" "}
-          <span className="font-medium text-slate-700">{s.googleMaps}</span> {s.mapIntroEnd2}
-        </p>
-        <div className="mt-6">
-          <LocationMap />
-        </div>
-        <a
-          href={site.mapsPlaceUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="mt-5 inline-flex text-sm font-semibold text-[var(--accent)] underline-offset-2 hover:underline"
-        >
-          {t.common.openInMaps}
-        </a>
+        ))}
       </div>
       <div className="mt-14">
         <p className="text-xs font-semibold uppercase tracking-[0.2em] text-zinc-500">{s.weeklySchedule}</p>

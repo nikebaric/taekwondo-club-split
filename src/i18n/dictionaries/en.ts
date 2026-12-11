@@ -83,6 +83,18 @@ export const en: Dictionary = {
         place: 'Hall · OS “BRDA"',
       },
       {
+        day: "Wednesday",
+        time: "17:00 – 18:15",
+        program: "Training (children & adults)",
+        place: "SC Gripe · hall no. 3",
+      },
+      {
+        day: "Thursday",
+        time: "12:00 – 14:00",
+        program: "Training (children & adults)",
+        place: "SC Gripe · hall no. 3",
+      },
+      {
         day: "Saturday",
         time: "17:00 – 18:00",
         program: "Training (children & adults)",
@@ -212,7 +224,7 @@ export const en: Dictionary = {
     metaDescription: "Where we train and session times",
     eyebrow: "Club",
     title: "Training",
-    subtitlePrefix: "Sessions are held at",
+    subtitlePrefix: "Sessions are held at Elementary School “BRDA” and Sportski centar Gripe.",
     subtitleSuffix: "For last-minute changes, check",
     subtitleSuffixEnd: "on Facebook first.",
     hall: "Training hall",
@@ -229,6 +241,11 @@ export const en: Dictionary = {
     tableTime: "Time",
     tableProgram: "Program",
     tablePlace: "Place",
+    gripe: {
+      venueName: "Sportski centar Gripe",
+      hallName: "Combat sports hall no. 3",
+      hours: "Wednesday 17:00–18:15 and Thursday 12:00–14:00.",
+    },
   },
   contact: {
     metaDescription: "phone and inquiry form",

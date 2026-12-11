@@ -16,11 +16,18 @@ import { site } from "@/config/site";
 type Props = {
   fullBleed?: boolean;  // optional with default — see destructuring below
   className?: string;
+  embedUrl?: string;
+  title?: string;
 };
 
 // Default parameter values: if `fullBleed` isn't passed, it defaults to `false`.
 // This is a JavaScript feature — TypeScript's `?` just marks it as optional in the type.
-export function LocationMap({ fullBleed = false, className = "" }: Props) {
+export function LocationMap({
+  fullBleed = false,
+  className = "",
+  embedUrl = site.mapsEmbedUrl,
+  title = `Lokacija — ${site.address.venueName}, ${site.address.street}, ${site.city}`,
+}: Props) {
   const shell = fullBleed
     ? `relative isolate min-h-[min(52vh,480px)] w-full overflow-hidden border-y border-slate-200 bg-[var(--surface)] shadow-inner ${className}`
     : `relative isolate aspect-[4/3] w-full overflow-hidden rounded-2xl border border-slate-200 bg-[var(--surface)] shadow-inner sm:aspect-video ${className}`;
@@ -35,8 +42,8 @@ export function LocationMap({ fullBleed = false, className = "" }: Props) {
           near the viewport — saves bandwidth on pages where the map is below the fold.
           `referrerPolicy` controls what URL info is sent to Google's servers. */}
       <iframe
-        title={`Lokacija — ${site.address.venueName}, ${site.address.street}, ${site.city}`}
-        src={site.mapsEmbedUrl}
+        title={title}
+        src={embedUrl}
         className={iframeClass}
         loading="lazy"
         referrerPolicy="no-referrer-when-downgrade"

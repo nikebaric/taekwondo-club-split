@@ -58,6 +58,15 @@ export const site = {
   /** Full location view in a new tab */
   mapsPlaceUrl:
     "https://www.google.com/maps/search/?api=1&query=Put+Brda+2%2C+21000+Split%2C+Hrvatska",
+  /** Second training hall — Sportski centar Gripe */
+  gripe: {
+    street: "Ulica slobode 16a",
+    postalCode: "21000",
+    mapsEmbedUrl:
+      "https://maps.google.com/maps?q=Ulica+slobode+16a,+21000+Split,+Hrvatska&hl=hr&z=17&output=embed",
+    mapsPlaceUrl:
+      "https://www.google.com/maps/search/?api=1&query=Sportski+centar+Gripe%2C+Ulica+slobode+16a%2C+21000+Split",
+  },
   /**
    * Competition medals — update numbers per club records.
    * Displayed on: homepage (hero).
